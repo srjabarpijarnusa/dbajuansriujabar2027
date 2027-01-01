@@ -32,22 +32,8 @@
 	<br>
 
   <h1>  </h1>
-<button type="button" onclick="refreshSheet()"> Refresh Data </button>
-
-<iframe id="sheetFrame"
-        src="https://docs.google.com/spreadsheets/d/e/2PACX-1vTCv7NgOjetxgfD1hR4fxEjDbSwStiX9sGUHhYmGVkDbI_0ScHTbvG5ZWzkzZcuGDahjNTxBtLzNey2/pubhtml?gid=136062060&single=true"
-        width="100%" height="500"></iframe>
-
-<script>
-  const SHEET_BASE_URL = "https://docs.google.com/spreadsheets/d/e/2PACX-1vTCv7NgOjetxgfD1hR4fxEjDbSwStiX9sGUHhYmGVkDbI_0ScHTbvG5ZWzkzZcuGDahjNTxBtLzNey2/pubhtml?gid=136062060&single=true";
-
-  function refreshSheet() {
-    const frame = document.getElementById("sheetFrame");
-    frame.src = SHEET_BASE_URL + "&_t=" + Date.now();
-  }
-
-  window.addEventListener("DOMContentLoaded", refreshSheet);
-</script>
+  <iframe src="https://docs.google.com/spreadsheets/d/e/2PACX-1vTCv7NgOjetxgfD1hR4fxEjDbSwStiX9sGUHhYmGVkDbI_0ScHTbvG5ZWzkzZcuGDahjNTxBtLzNey2/pubhtml?gid=136062060&single=true"
+          width="100%" height="500"></iframe>
 		  
 </body>
 </html>
